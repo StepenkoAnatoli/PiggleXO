@@ -1,5 +1,8 @@
 import unittest
-from pilot import assess
+if __package__:
+    from .pilot import assess
+else:
+    from pilot import assess
 
 
 class Pilot(unittest.TestCase):
